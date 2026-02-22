@@ -6,7 +6,7 @@ These functions analyze study effeciency during fasting. It calculates for how l
 
 ## Part 3 - Energy Model Explanation
 
-This part calculates energy level during fasting. 
+This part calculates energy level during fasting. It calculates how long a person studies and calculates energy levels from that.
 
 ### Energy Graph
 
@@ -22,6 +22,7 @@ cd engineering-adda-l1t1-challenge
 ```
 
 ### Activate virtual environment for the repo:
+*The backslashes are for windows specifically*
 ```
 python -m venv .venv
 .\.venv\Scripts\activate
